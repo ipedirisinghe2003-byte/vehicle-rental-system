@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vehicle Rental System - Login</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="wrapper">
+        <!-- Header Section -->
+        <header>
+            <img src="images/logo.png" alt="logo" class="logo" width="100px" height="40px">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="carlist.html">CarList</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="signup.html"><button>Sign up</button></a>
+                <a href="login.html"><button>Log in</button></a>
+            </div>
+        </header>
+
+        <!-- Login Form Section -->
+        <section class="auth-section">
+            <div class="auth-container">
+                <h2>Log In to Your Account</h2>
+                <form action="login.php" method="POST">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required />
+    
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required />
+                    
+                    <button type="submit" class="auth-button">Log In</button>
+                    <br>
+                    <p id="error-message"></p>
+                    <br>
+                    Don't have an account? <a href="signup.html">Signup</a>
+                    </p>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2024 Vehicle Rental System. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com"><img src="images/pic4.png" alt="Facebook" /></a>
+                <a href="https://www.instagram.com"><img src="images/pic6.jpg" alt="Instagram" /></a>
+                <a href="https://www.linkedin.com"><img src="images/pic5.png" alt="LinkedIn" /></a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript for CRUD and Login Logic -->
+    <script>
+        // Admin login credentials (for login functionality)
+        const adminEmail = "admin@example.com";
+        const adminPassword = "admin123";
+
+        // Handle login form submission
+        document.getElementById('login-form').addEventListener('submit', function (event) {
+            event.preventDefault(); // Prevent default form submission
+
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+
+            if (email === adminEmail && password === adminPassword) {
+                window.location.href = 'admin.html'; // Redirect to admin dashboard
+            } else {
+                document.getElementById('error-message').style.display = 'block'; // Show error message
+            }
+        });
+    </script>
+</body>
+</html>

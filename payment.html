@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vehicle Rental System - Payment</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .vehicle-buttons a {
+        background-color: red;
+        color: white;
+        padding: 5px 10px;
+        text-align: center;
+        font-size: 25px;
+        text-decoration: none;
+      }
+      body{
+        background-image: url(images/banking1.jpg);
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- Header Section -->
+      <header>
+        <img
+          src="images/logo.png"
+          alt="logo"
+          class="logo"
+          width="100px"
+          height="40px"
+        />
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="carlist.html">CarList</a></li>
+          </ul>
+        </nav>
+        <div class="auth-buttons">
+          <a href="signup.html"><button>Sign up</button></a>
+          <a href="login.html"><button>Log in</button></a>
+        </div>
+      </header>
+      <!-- Main Payment Section -->
+      <main class="payment-container">
+        <!-- image section -->
+        
+
+        <!-- Payment Info Section -->
+        <section class="payment-info">
+          <form action="paymentInsert.php" method="post">
+            <div class="form-group">
+              <label for="card-number">Credit Card Number</label>
+              <input
+                type="text"
+                name="card_number"
+                placeholder="Enter your card number"
+              />
+            </div>
+            <div class="form-group">
+              <label for="expiry-date">Expiry Date</label>
+              <input type="date" name="expiry_date" />
+            </div>
+            <div class="form-group">
+              <label for="cvv">Card Verification Number</label>
+              <input type="text" name="cvv" placeholder="CVV" />
+            </div>
+            <div class="form-group">
+              <label for="city">City</label>
+              <input type="text" name="city" placeholder="Enter your city" />
+            </div>
+            <div class="form-group">
+              <label for="zip_code">Zip Code</label>
+              <input
+                type="text"
+                name="zip_code"
+                placeholder="Enter your zip code"
+              />
+            </div>
+            <button type="submit" class="buy-btn">Buy</button>
+          </form>
+          <div class="price">
+            <p><strong id="car-name">Car Name</strong></p>
+            <p><strong id="car-price">Price: Rs 0.00</strong></p>
+          </div>
+          <div class="vehicle-buttons">
+            <br />
+            <a href="myPayments.php">My Orders</a>
+          </div>
+        </section>
+      </main>
+    </div>
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2024 Vehicle Rental System. All rights reserved.</p>
+      <div class="social-links">
+        <a href="https://www.facebook.com"
+          ><img src="images/pic4.jpg" alt="Facebook"
+        /></a>
+        <a href="https://www.instagram.com"
+          ><img src="images/pic6.jpg" alt="Instagram"
+        /></a>
+        <a href="https://www.linkedin.com"
+          ><img src="images/pic5.jpg" alt="LinkedIn"
+        /></a>
+      </div>
+    </footer>
+
+    <!-- JavaScript to extract URL parameters and set car details -->
+    <script>
+      // Function to get URL parameters
+      function getUrlParams() {
+        const params = new URLSearchParams(window.location.search);
+        return {
+          name: params.get("name"),
+          price: params.get("price"),
+        };
+      }
+
+      // Set car details in the payment section
+      function setCarDetails() {
+        const carDetails = getUrlParams();
+        if (carDetails.name && carDetails.price) {
+          document.getElementById("car-name").innerText = carDetails.name;
+          document.getElementById("car-price").innerText =
+            "Price: $ " + carDetails.price;
+        }
+      }
+
+      // Run the function when the page loads
+      window.onload = setCarDetails;
+    </script>
+  </body>
+</html>

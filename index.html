@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vehicle Rental System</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .auth-buttons {
+        display: flex;
+        justify-content: center; /* Centers the buttons horizontally */
+        gap: 5px; /* Adds space between buttons */
+        margin: 10px 0; /* Adds vertical margin */
+      }
+
+      .auth-buttons button {
+        background-color: #007bff; /* Blue background color */
+        color: white; /* White text color */
+        padding: 10px 20px; /* Padding for button */
+        border: none; /* Removes border */
+        border-radius: 5px; /* Rounded corners */
+        cursor: pointer; /* Changes cursor to pointer */
+        transition: background-color 0.3s; /* Smooth background color change */
+      }
+
+      .auth-buttons button:hover {
+        background-color: #0056b3; /* Darker blue on hover */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- Header Section -->
+      <header>
+        <img
+          src="images/logo.png"
+          alt="logo"
+          class="logo"
+          width="100px"
+          height="40px"
+        />
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="carlist.html">CarList</a></li>
+          </ul>
+        </nav>
+        <div class="auth-buttons">
+          <a href="signup.html"><button>Sign up</button></a>
+          <a href="login.html"><button>Log in</button></a>
+          <a href="adminlogin.html"><button>Admin Login</button></a>
+          <!-- Admin Login added here -->
+        </div>
+      </header>
+
+      <!-- Hero Section with Video Background -->
+      <section class="hero">
+        <video autoplay loop muted playsinline class="hero-video">
+          <source src="images/video1.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-content">
+          <h1>Looking to rent <br />a vehicle.</h1>
+          <p>
+            Welcome to
+            <font color="red"
+              ><b><i>Wheels4U</i></b></font
+            >, your trusted vehicle rental partner. <br />
+            We offer a wide range of vehicles for any occasion, <br />
+            with an easy booking process. <br />
+            Enjoy reliable, well-maintained vehicles for your next trip!
+          </p>
+          <div class="cta-buttons">
+            <a href="signup.html"
+              ><button class="get-started">Get Started</button></a
+            >
+            <a href="about.html"
+              ><button class="learn-more">Learn More</button></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works Section -->
+      <section class="how-it-works">
+        <h2>How It Works?</h2>
+        <br />
+        <div class="steps">
+          <div class="step">
+            <img src="images/pic1.jfif" alt="Choose a vehicle" />
+            <h3>Choose a vehicle</h3>
+            <p>Select the best vehicle that fits your needs.</p>
+          </div>
+          <div class="step">
+            <img src="images/pic2.jpg" alt="Set up payment & dates" />
+            <h3>Set up payment & dates</h3>
+            <p>Choose the payment method and book your date.</p>
+          </div>
+          <div class="step">
+            <img src="images/pic3.jpg" alt="Book your car" />
+            <h3>Book your car</h3>
+            <p>Confirm your booking and enjoy your trip.</p>
+          </div>
+        </div>
+        <br />
+        <hr />
+      </section>
+
+      <!-- Features Section -->
+      <section class="features">
+        <h2>Why Choose Us?</h2>
+        <div class="feature-list">
+          <div class="feature">
+            <img src="images/pic9.jpg" alt="Perfect Rental Car" width="80px" />
+            <h3>Perfect Rental Car</h3>
+            <p>Find the ideal car for your trip, suited to your needs.</p>
+          </div>
+          <div class="feature">
+            <img src="images/pic7.jpg" alt="Trusted Service" width="80px" />
+            <h3>Trusted Service</h3>
+            <p>
+              We offer reliable customer service and a seamless rental
+              experience.
+            </p>
+          </div>
+          <div class="feature">
+            <img src="images/pic8.jpg" alt="Affordable Prices" width="80px" />
+            <h3>Affordable Prices</h3>
+            <p>Get the best deals and affordable rates for every rental.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <p>&copy; 2024 Vehicle Rental System. All rights reserved.</p>
+        <div class="social-links">
+          <a href="https://www.facebook.com"
+            ><img src="images/pic4.png" alt="Facebook"
+          /></a>
+          <a href="https://www.instergram.com"
+            ><img src="images/pic6.jpg" alt="Instagram"
+          /></a>
+          <a href="https://www.linkdin.com"
+            ><img src="images/pic5.png" alt="LinkedIn"
+          /></a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

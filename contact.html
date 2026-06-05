@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vehicle Rental System - Contact Us</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .view-messages-btn {
+        background-color: #28a745;
+        color: white;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        text-align: center;
+        display: inline-block;
+        margin-top: 15px;
+        text-decoration: none;
+        font-size: 16px;
+      }
+
+      .view-messages-btn:hover {
+        background-color: #218838;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <img
+          src="images/logo.png"
+          alt="logo"
+          class="logo"
+          width="100px"
+          height="40px"
+        />
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="carlist.html">CarList</a></li>
+          </ul>
+        </nav>
+        <div class="auth-buttons">
+          <a href="signup.html"><button>Sign up</button></a>
+          <a href="login.html"><button>Log in</button></a>
+        </div>
+      </header>
+
+      <section class="contact">
+        <div class="contact-container">
+          <div class="contact-info">
+            <h2>Contact Us</h2>
+            <p>
+              We're here to help! Whether you're looking for more information
+              about our vehicles, need help with a booking, or have any concerns
+              during your rental period, feel free to reach out to us.
+            </p>
+            <ul>
+              <li>
+                <img src="images/pic13.jpg" alt="Phone Icon" />
+                <b>Call us</b> : +94 11 754 4801
+              </li>
+              <li>
+                <img src="images/pic14.jpg" alt="Mail Icon" />
+                <b>Mail</b> : info@wheels4U.com
+              </li>
+              <li>
+                <img src="images/pic15.jpg" alt="Address Icon" />
+                <b>Address</b> : 181, New Kandy Road, Malabe, Sri Lanka.
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-form">
+            <div class="contact-container1">
+              <form action="contact.php" method="POST">
+                <div class="form-group">
+                  <label for="name">Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone</label>
+                  <input
+                    type="text"
+                    id="phone"
+                    name="phone"
+                    placeholder="Phone number"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Your Email"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="message">Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Type your message"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="contact-button">Submit</button>
+              </form>
+              <a href="myMessages.php" class="view-messages-btn">My Messages</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <p>&copy; 2024 Vehicle Rental System. All rights reserved.</p>
+        <div class="social-links">
+          <a href="https://www.facebook.com"
+            ><img src="images/pic4.png" alt="Facebook"
+          /></a>
+          <a href="https://www.instagram.com"
+            ><img src="images/pic6.jpg" alt="Instagram"
+          /></a>
+          <a href="https://www.linkedin.com"
+            ><img src="images/pic5.png" alt="LinkedIn"
+          /></a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
